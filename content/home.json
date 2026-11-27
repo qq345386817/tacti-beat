@@ -29,7 +29,52 @@
     "compatHeading": "ما الذي يدعمه جهازك؟",
     "compatDevice": "يتطلب الاهتزاز جهاز iPhone متوافقًا مزودًا بمحرك Taptic Engine. يمكنك تشغيل الصوت وعرض التحليل على iPad دون افتراض وجود اهتزاز مماثل.",
     "resourcesHeading": "تعرّف على المزيد",
-    "endHeading": "جرّب نبضًا ملحميًا"
+    "endHeading": "جرّب نبضًا ملحميًا",
+    "ui": {
+      "heroBadge": "iPhone · محرّك Taptic Engine",
+      "heroMetrics": [
+        "٣ أوضاع استماع",
+        "٦ إعدادات مسبقة",
+        "٤ مقاطع مضمّنة"
+      ],
+      "stageStatus": "الصوت ← الاهتزاز · معاينة",
+      "stagePlay": "تشغيل النبض",
+      "stagePause": "إيقاف مؤقت",
+      "modesEyebrow": "ثلاث طرق للاستماع",
+      "modeTags": [
+        "إعادة بلا اتصال",
+        "الميكروفون",
+        "رابط مباشر"
+      ],
+      "tuneEyebrow": "مختبر الإحساس",
+      "feelMetrics": [
+        "الشدة",
+        "الكثافة",
+        "الحدّة"
+      ],
+      "presetHints": [
+        "توازن شامل يناسب أغلب المقاطع وتجربتك الأولى.",
+        "ثقل أعمق للترددات المنخفضة وإبراز الإيقاعات القوية.",
+        "نبضات متباعدة بوضوح لتتبّع الإيقاع بسهولة.",
+        "استجابة أكثر حدّة تُظهر التفاصيل والضربات الدقيقة.",
+        "ملمس اهتزاز ألطف وأكثر نعومة للمقاطع الكثيفة.",
+        "تدرّج سلس يواكب حركة الصوت واللحن."
+      ],
+      "previewNote": "معاينة توضيحية للإيقاع وليست قياسًا فعليًا لاهتزاز الجهاز.",
+      "stepsEyebrow": "ابدأ بسرعة",
+      "compatEyebrow": "قبل التشغيل",
+      "faqEyebrow": "أسئلة شائعة",
+      "resourcesEyebrow": "أدلة تفصيلية",
+      "backToTop": "العودة للأعلى",
+      "pulseTap": "جرّب نبضة",
+      "soundToggle": "صوت الإيقاع (اختياري)",
+      "compatTitles": [
+        "الأجهزة المتوافقة",
+        "مصادر الصوت والحدود"
+      ],
+      "closeDialog": "إغلاق معاينة الصورة",
+      "heroTapHint": "انقر على المسرح لإطلاق موجة نبض"
+    }
   },
   "hi": {
     "skip": "मुख्य सामग्री पर जाएँ",
@@ -61,7 +106,52 @@
     "compatHeading": "आपके डिवाइस पर क्या उपलब्ध है?",
     "compatDevice": "कंपन के लिए Taptic Engine वाला समर्थित iPhone चाहिए। iPad पर ऑडियो और विश्लेषण दिख सकते हैं, लेकिन iPhone जैसे कंपन मानकर न चलें।",
     "resourcesHeading": "और जानें",
-    "endHeading": "एपिक पल्स से शुरू करें"
+    "endHeading": "एपिक पल्स से शुरू करें",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 सुनने के मोड",
+        "6 कंपन प्रीसेट",
+        "4 बिल्ट-इन डेमो"
+      ],
+      "stageStatus": "ध्वनि → कंपन · झलक",
+      "stagePlay": "ताल चलाएँ",
+      "stagePause": "रोकें",
+      "modesEyebrow": "सुनने के तीन रास्ते",
+      "modeTags": [
+        "ऑफ़लाइन रीप्ले",
+        "माइक्रोफ़ोन",
+        "सीधा लिंक"
+      ],
+      "tuneEyebrow": "कंपन अनुभव लैब",
+      "feelMetrics": [
+        "तीव्रता",
+        "घनत्व",
+        "तीखापन"
+      ],
+      "presetHints": [
+        "अधिकांश गीतों और पहली तुलना के लिए संतुलित शुरुआत।",
+        "किक ड्रम और भारी बास पर ज़ोर देने वाला गहरा अनुभव।",
+        "साफ़ अंतराल वाली धड़कनें ताकि ताल आसानी से समझ आए।",
+        "छोटे ताल और तेज़ आघातों को उभारने वाली स्पष्ट प्रतिक्रिया।",
+        "तेज़ झटकों की जगह मुलायम और बारीक कंपन बनावट।",
+        "आवाज़ और धुन के उतार-चढ़ाव के साथ बहने वाली लय।"
+      ],
+      "previewNote": "यह केवल ताल का दृश्य उदाहरण है, डिवाइस का मापा गया कंपन नहीं।",
+      "stepsEyebrow": "शुरुआत कैसे करें",
+      "compatEyebrow": "प्ले करने से पहले",
+      "faqEyebrow": "अक्सर पूछे जाने वाले सवाल",
+      "resourcesEyebrow": "विस्तृत गाइड",
+      "backToTop": "ऊपर जाएँ",
+      "pulseTap": "पल्स आज़माएँ",
+      "soundToggle": "बीट ध्वनि (वैकल्पिक)",
+      "compatTitles": [
+        "समर्थित डिवाइस",
+        "ऑडियो स्रोत और सीमाएँ"
+      ],
+      "closeDialog": "छवि प्रीव्यू बंद करें",
+      "heroTapHint": "पल्स तरंग देखने के लिए स्टेज पर क्लिक करें"
+    }
   },
   "ru": {
     "skip": "Перейти к содержимому",
@@ -93,7 +183,52 @@
     "compatHeading": "Поддержка устройств и источников",
     "compatDevice": "Для вибрации нужен совместимый iPhone с Taptic Engine. На iPad можно воспроизводить звук и смотреть анализ, но не стоит ожидать такой же отдачи.",
     "resourcesHeading": "Подробнее",
-    "endHeading": "Начните с «Эпического пульса»"
+    "endHeading": "Начните с «Эпического пульса»",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 режима",
+        "6 пресетов",
+        "4 встроенных демо"
+      ],
+      "stageStatus": "Звук → Тактильность · Превью",
+      "stagePlay": "Запустить ритм",
+      "stagePause": "Пауза",
+      "modesEyebrow": "Три способа слушать",
+      "modeTags": [
+        "Офлайн-повтор",
+        "Микрофон",
+        "Прямая ссылка"
+      ],
+      "tuneEyebrow": "Лаборатория пресетов",
+      "feelMetrics": [
+        "Интенсивность",
+        "Плотность",
+        "Резкость"
+      ],
+      "presetHints": [
+        "Универсальный баланс для первого знакомства и разных жанров.",
+        "Более плотная подача низких частот и выраженный бас.",
+        "Чётко разделённые сильные доли, по которым легко считывать ритм.",
+        "Острые акценты для мелкой перкуссии и коротких атак.",
+        "Мягкая тактильная текстура, когда жёсткие удары кажутся частыми.",
+        "Плавная динамика, следующая за голосом и мелодической линией."
+      ],
+      "previewNote": "Иллюстративное превью ритма, а не измерение вибрации устройства.",
+      "stepsEyebrow": "Быстрый старт",
+      "compatEyebrow": "Перед началом",
+      "faqEyebrow": "Частые вопросы",
+      "resourcesEyebrow": "Подробные руководства",
+      "backToTop": "Наверх",
+      "pulseTap": "Импульс",
+      "soundToggle": "Звук ритма (по желанию)",
+      "compatTitles": [
+        "Совместимые устройства",
+        "Источники и ограничения"
+      ],
+      "closeDialog": "Закрыть просмотр",
+      "heroTapHint": "Нажмите на сцену, чтобы увидеть импульс"
+    }
   },
   "en-US": {
     "tagline": "Feel the beat. Not just the sound.",
@@ -125,7 +260,52 @@
     "resourcesHeading": "Go a little deeper",
     "endHeading": "Give your next beat another dimension.",
     "skip": "Skip to content",
-    "imageLabel": "Open App screenshot"
+    "imageLabel": "Open App screenshot",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 listening modes",
+        "6 haptic presets",
+        "4 built-in demos"
+      ],
+      "stageStatus": "Sound → Touch · Preview",
+      "stagePlay": "Play pulse",
+      "stagePause": "Pause pulse",
+      "modesEyebrow": "Three listening paths",
+      "modeTags": [
+        "Offline replay",
+        "Microphone",
+        "Direct URL"
+      ],
+      "tuneEyebrow": "Haptic feel lab",
+      "feelMetrics": [
+        "Intensity",
+        "Density",
+        "Edge"
+      ],
+      "presetHints": [
+        "Balanced all-round response for everyday tracks and first auditions.",
+        "Heavier low-end weight that emphasizes kick drums and bass drops.",
+        "Clean, clearly spaced downbeats for easy rhythmic tracking.",
+        "Sharper transients that surface small percussion and crisp attacks.",
+        "Finer, softer tactile grain when hard taps feel too busy.",
+        "Smooth phrasing cues that follow vocal and melodic movement."
+      ],
+      "previewNote": "Illustrative rhythm preview — not measured device vibration.",
+      "stepsEyebrow": "Quick start",
+      "compatEyebrow": "Before you press play",
+      "faqEyebrow": "FAQ",
+      "resourcesEyebrow": "Deep-dive guides",
+      "backToTop": "Back to top",
+      "pulseTap": "Tap pulse",
+      "soundToggle": "Optional beat sound",
+      "compatTitles": [
+        "Device hardware",
+        "Sources & boundaries"
+      ],
+      "closeDialog": "Close image preview",
+      "heroTapHint": "Click stage to trigger a pulse ripple"
+    }
   },
   "zh-Hans": {
     "tagline": "不只听见节拍，也能触到节奏。",
@@ -157,7 +337,52 @@
     "resourcesHeading": "进一步了解",
     "endHeading": "让下一段节拍，多一种感受。",
     "skip": "跳转到正文",
-    "imageLabel": "查看 App 截图"
+    "imageLabel": "查看 App 截图",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine 触感引擎",
+      "heroMetrics": [
+        "3 种监听模式",
+        "6 种触觉预设",
+        "4 首内置演示"
+      ],
+      "stageStatus": "声音 → 触觉 · 节奏示意",
+      "stagePlay": "播放节奏",
+      "stagePause": "暂停节奏",
+      "modesEyebrow": "三种监听路径",
+      "modeTags": [
+        "离线重播",
+        "麦克风实时",
+        "兼容直链"
+      ],
+      "tuneEyebrow": "触感调节实验室",
+      "feelMetrics": [
+        "强度",
+        "密度",
+        "边缘感"
+      ],
+      "presetHints": [
+        "均衡自然的默认选择，适合大多数曲目与首次对比试听。",
+        "强化低频分量与厚重感，突出底鼓与贝斯的下潜冲击。",
+        "节拍间隔干净清晰，让每一记重拍更容易通过手感读出。",
+        "提升瞬态锐度，把细碎打击乐与清脆起音呈现出来。",
+        "更细腻柔和的触感颗粒，适合重击感偏密时的舒适聆听。",
+        "顺滑的起伏过渡，贴合人声语句与旋律线条的流动。"
+      ],
+      "previewNote": "以上为节奏规律示意，并非手机实测震动数据。",
+      "stepsEyebrow": "快速上手",
+      "compatEyebrow": "使用前须知",
+      "faqEyebrow": "常见问题",
+      "resourcesEyebrow": "深入指南",
+      "backToTop": "返回顶部",
+      "pulseTap": "试振一拍",
+      "soundToggle": "可选节拍提示音",
+      "compatTitles": [
+        "设备要求",
+        "声音来源与边界"
+      ],
+      "closeDialog": "关闭截图预览",
+      "heroTapHint": "点击舞台触发一次脉冲波纹"
+    }
   },
   "zh-Hant": {
     "tagline": "不只聽見節拍，也能觸到節奏。",
@@ -189,7 +414,52 @@
     "resourcesHeading": "進一步了解",
     "endHeading": "讓下一段節拍，多一種感受。",
     "skip": "跳至正文",
-    "imageLabel": "查看 App 截圖"
+    "imageLabel": "查看 App 截圖",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine 觸覺引擎",
+      "heroMetrics": [
+        "3 種聆聽模式",
+        "6 種觸覺預設",
+        "4 首內建示範"
+      ],
+      "stageStatus": "聲音 → 觸覺 · 節奏示意",
+      "stagePlay": "播放節奏",
+      "stagePause": "暫停節奏",
+      "modesEyebrow": "三種聆聽路徑",
+      "modeTags": [
+        "離線重播",
+        "麥克風即時",
+        "相容直連"
+      ],
+      "tuneEyebrow": "觸感調節實驗室",
+      "feelMetrics": [
+        "強度",
+        "密度",
+        "邊緣感"
+      ],
+      "presetHints": [
+        "均衡自然的首選設定，適合多數曲目與首次對比試聽。",
+        "強化低頻份量與厚重感，突顯底鼓與貝斯的下潛力道。",
+        "節拍間隔乾淨清楚，讓每一記重拍更容易以觸覺辨識。",
+        "提升瞬態銳度，呈現細膩打擊樂與清脆起音細節。",
+        "更細緻柔和的觸感紋理，適合重擊偏密時的舒適聆聽。",
+        "滑順的起伏過渡，貼合人聲語句與旋律線條的流動。"
+      ],
+      "previewNote": "以上為節奏規律示意，並非裝置實測震動資料。",
+      "stepsEyebrow": "快速上手",
+      "compatEyebrow": "開始前須知",
+      "faqEyebrow": "常見問題",
+      "resourcesEyebrow": "深入指南",
+      "backToTop": "回到頂部",
+      "pulseTap": "試振一拍",
+      "soundToggle": "選用節拍提示音",
+      "compatTitles": [
+        "裝置需求",
+        "聲音來源與邊界"
+      ],
+      "closeDialog": "關閉截圖預覽",
+      "heroTapHint": "點擊舞台觸發一次脈衝波紋"
+    }
   },
   "de-DE": {
     "tagline": "Den Beat nicht nur hören. Auch fühlen.",
@@ -221,7 +491,52 @@
     "resourcesHeading": "Mehr entdecken",
     "endHeading": "Gib deinem nächsten Beat eine neue Dimension.",
     "skip": "Zum Inhalt springen",
-    "imageLabel": "App-Screenshot öffnen"
+    "imageLabel": "App-Screenshot öffnen",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 Hörmodi",
+        "6 Haptik-Presets",
+        "4 integrierte Demos"
+      ],
+      "stageStatus": "Klang → Berührung · Vorschau",
+      "stagePlay": "Puls starten",
+      "stagePause": "Pausieren",
+      "modesEyebrow": "Drei Wege zum Rhythmus",
+      "modeTags": [
+        "Offline-Wiedergabe",
+        "Mikrofon",
+        "Direkte URL"
+      ],
+      "tuneEyebrow": "Haptik-Preset-Labor",
+      "feelMetrics": [
+        "Intensität",
+        "Dichte",
+        "Kontur"
+      ],
+      "presetHints": [
+        "Ausgewogene Grundeinstellung für alltägliche Tracks und erste Vergleiche.",
+        "Mehr Tiefenfundament für druckvolle Kickdrums und Bass-Drops.",
+        "Klar getrennte Impulse, damit jeder Downbeat deutlich lesbar bleibt.",
+        "Schärfere Transienten für feine Percussion und präzise Anschläge.",
+        "Feinere taktile Struktur, wenn harte Schläge zu unruhig wirken.",
+        "Weiche Übergänge, die Gesang und melodischen Bewegungen folgen."
+      ],
+      "previewNote": "Veranschaulichte Rhythmusvorschau – keine gemessene Gerätevibration.",
+      "stepsEyebrow": "So funktioniert’s",
+      "compatEyebrow": "Vor dem Start",
+      "faqEyebrow": "Häufige Fragen",
+      "resourcesEyebrow": "Weitere Themen",
+      "backToTop": "Nach oben",
+      "pulseTap": "Impuls testen",
+      "soundToggle": "Optionaler Beat-Ton",
+      "compatTitles": [
+        "Geräteanforderung",
+        "Quellen & Grenzen"
+      ],
+      "closeDialog": "Bildvorschau schließen",
+      "heroTapHint": "Bühne anklicken für einen Puls-Impuls"
+    }
   },
   "fr-FR": {
     "tagline": "Le rythme ne s’écoute pas seulement. Il se ressent.",
@@ -253,7 +568,52 @@
     "resourcesHeading": "Pour aller plus loin",
     "endHeading": "Donnez une nouvelle dimension au prochain rythme.",
     "skip": "Aller au contenu",
-    "imageLabel": "Ouvrir la capture de l’app"
+    "imageLabel": "Ouvrir la capture de l’app",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 modes d’écoute",
+        "6 préréglages",
+        "4 démos intégrées"
+      ],
+      "stageStatus": "Son → Toucher · Aperçu",
+      "stagePlay": "Animer",
+      "stagePause": "Pause",
+      "modesEyebrow": "Trois façons d’écouter",
+      "modeTags": [
+        "Hors ligne",
+        "Microphone",
+        "URL directe"
+      ],
+      "tuneEyebrow": "Atelier de sensations",
+      "feelMetrics": [
+        "Intensité",
+        "Densité",
+        "Précision"
+      ],
+      "presetHints": [
+        "Un rendu équilibré pour découvrir TactiBeat sur tout type de morceau.",
+        "Plus de présence dans les graves pour souligner grosses caisses et basses.",
+        "Des impulsions nettement espacées pour suivre facilement la cadence.",
+        "Des attaques plus vives qui révèlent les percussions fines.",
+        "Un grain tactile plus doux quand les coups secs semblent trop denses.",
+        "Des nuances fluides qui accompagnent la voix et la mélodie."
+      ],
+      "previewNote": "Aperçu illustratif du rythme — ne mesure pas la vibration réelle de l’appareil.",
+      "stepsEyebrow": "Premiers pas",
+      "compatEyebrow": "Avant de lancer",
+      "faqEyebrow": "Questions fréquentes",
+      "resourcesEyebrow": "Guides détaillés",
+      "backToTop": "Haut de page",
+      "pulseTap": "Tester un battement",
+      "soundToggle": "Son rythmique optionnel",
+      "compatTitles": [
+        "Appareil requis",
+        "Sources et limites"
+      ],
+      "closeDialog": "Fermer l’aperçu",
+      "heroTapHint": "Cliquez sur la scène pour déclencher une impulsion"
+    }
   },
   "es-ES": {
     "tagline": "No solo escuches el ritmo. Siéntelo.",
@@ -285,7 +645,52 @@
     "resourcesHeading": "Descubre más",
     "endHeading": "Dale otra dimensión a tu próximo beat.",
     "skip": "Saltar al contenido",
-    "imageLabel": "Abrir captura de la app"
+    "imageLabel": "Abrir captura de la app",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 modos de escucha",
+        "6 presets hápticos",
+        "4 demos integradas"
+      ],
+      "stageStatus": "Sonido → Tacto · Vista previa",
+      "stagePlay": "Reproducir pulso",
+      "stagePause": "Pausar",
+      "modesEyebrow": "Tres formas de escuchar",
+      "modeTags": [
+        "Sin conexión",
+        "Micrófono",
+        "URL directa"
+      ],
+      "tuneEyebrow": "Laboratorio háptico",
+      "feelMetrics": [
+        "Intensidad",
+        "Densidad",
+        "Nitidez"
+      ],
+      "presetHints": [
+        "Equilibrio versátil para probar TactiBeat con cualquier género.",
+        "Mayor peso en graves para resaltar bombos y líneas de bajo.",
+        "Pulsos bien separados para seguir el compás con total claridad.",
+        "Ataques más definidos que destacan percusión ligera y matices.",
+        "Textura táctil más suave cuando los golpes fuertes resultan intensos.",
+        "Transiciones fluidas que acompañan el movimiento vocal y melódico."
+      ],
+      "previewNote": "Vista previa ilustrativa del ritmo; no representa vibración medida.",
+      "stepsEyebrow": "Cómo empezar",
+      "compatEyebrow": "Antes de empezar",
+      "faqEyebrow": "Preguntas frecuentes",
+      "resourcesEyebrow": "Guías detalladas",
+      "backToTop": "Volver arriba",
+      "pulseTap": "Probar pulso",
+      "soundToggle": "Sonido de pulso opcional",
+      "compatTitles": [
+        "Dispositivo compatible",
+        "Fuentes y límites"
+      ],
+      "closeDialog": "Cerrar vista previa",
+      "heroTapHint": "Haz clic en el escenario para activar un pulso"
+    }
   },
   "ja": {
     "tagline": "ビートは、聴くだけじゃない。触れて感じる。",
@@ -317,7 +722,52 @@
     "resourcesHeading": "もっと詳しく",
     "endHeading": "次のビートに、新しい感覚を。",
     "skip": "本文へ移動",
-    "imageLabel": "App のスクリーンショットを開く"
+    "imageLabel": "App のスクリーンショットを開く",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3つのモード",
+        "6つのプリセット",
+        "4つの内蔵デモ"
+      ],
+      "stageStatus": "音 → 触覚 · パルスプレビュー",
+      "stagePlay": "パルス再生",
+      "stagePause": "一時停止",
+      "modesEyebrow": "3つの聴き方",
+      "modeTags": [
+        "オフライン再生",
+        "マイク入力",
+        "直接URL"
+      ],
+      "tuneEyebrow": "触覚プリセット試聴",
+      "feelMetrics": [
+        "強度",
+        "密度",
+        "エッジ"
+      ],
+      "presetHints": [
+        "幅広い曲になじむバランス設計。最初の聴き比べにおすすめです。",
+        "キックやベースの存在感を強調する、重厚な低音寄りの触感。",
+        "強拍の間隔をくっきり保ち、ビートを追いやすくした設計。",
+        "細かなアタックやパーカッションを際立たせるシャープな反応。",
+        "強いヒットを抑え、きめ細かな質感で心地よく感じられます。",
+        "ボーカルやメロディの流れに沿った、なめらかな抑揚表現。"
+      ],
+      "previewNote": "リズム傾向のイメージ表示です（端末の実測振動ではありません）。",
+      "stepsEyebrow": "使い方の流れ",
+      "compatEyebrow": "ご利用前の確認",
+      "faqEyebrow": "よくある質問",
+      "resourcesEyebrow": "詳しく見る",
+      "backToTop": "トップへ戻る",
+      "pulseTap": "1拍ためす",
+      "soundToggle": "ビート音（任意）",
+      "compatTitles": [
+        "対応デバイス",
+        "音源と制限事項"
+      ],
+      "closeDialog": "プレビューを閉じる",
+      "heroTapHint": "ステージをクリックしてパルスを表示"
+    }
   },
   "ko": {
     "tagline": "비트를 듣는 데서, 느끼는 데로.",
@@ -349,6 +799,51 @@
     "resourcesHeading": "더 알아보기",
     "endHeading": "다음 비트에 새로운 감각을 더하세요.",
     "skip": "본문으로 이동",
-    "imageLabel": "앱 스크린샷 열기"
+    "imageLabel": "앱 스크린샷 열기",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3가지 모드",
+        "6가지 프리셋",
+        "4개 내장 데모"
+      ],
+      "stageStatus": "소리 → 촉각 · 펄스 미리보기",
+      "stagePlay": "펄스 재생",
+      "stagePause": "일시정지",
+      "modesEyebrow": "세 가지 청취 방식",
+      "modeTags": [
+        "오프라인 재생",
+        "마이크 입력",
+        "직접 URL"
+      ],
+      "tuneEyebrow": "촉각 프리셋 미리보기",
+      "feelMetrics": [
+        "강도",
+        "밀도",
+        "선명도"
+      ],
+      "presetHints": [
+        "다양한 장르에 자연스럽게 어울리는 균형 잡힌 기본 프리셋입니다.",
+        "킥 드럼과 저음의 무게감을 강조해 묵직한 타격감을 전합니다.",
+        "박자 사이의 간격을 뚜렷하게 살려 리듬을 쉽게 따라갈 수 있습니다.",
+        "날카로운 어택과 잔타악기 디테일을 또렷하게 표현합니다.",
+        "강한 타격 대신 부드럽고 섬세한 촉감 결을 느낄 수 있습니다.",
+        "보컬과 멜로디의 흐름을 따라 부드럽게 이어지는 움직임을 담습니다."
+      ],
+      "previewNote": "리듬 성향을 보여주는 예시이며 실제 기기 진동 측정값이 아닙니다.",
+      "stepsEyebrow": "시작하기",
+      "compatEyebrow": "재생 전 확인",
+      "faqEyebrow": "자주 묻는 질문",
+      "resourcesEyebrow": "자세히 보기",
+      "backToTop": "맨 위로",
+      "pulseTap": "한 박자 미리보기",
+      "soundToggle": "비트 사운드 (선택)",
+      "compatTitles": [
+        "지원 기기",
+        "오디오 소스 및 제한"
+      ],
+      "closeDialog": "이미지 미리보기 닫기",
+      "heroTapHint": "무대를 클릭해 펄스 파동을 확인하세요"
+    }
   }
 }

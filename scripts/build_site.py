@@ -23,8 +23,8 @@ BREADCRUMB_LABELS.update({'ar': 'مسار التنقل', 'hi': 'नेविग�
 HREFLANG = {'en-US': 'en', 'de-DE': 'de', 'fr-FR': 'fr', 'es-ES': 'es'}
 RTL = {'ar'}
 STORE = "https://apps.apple.com/app/id6769032242"
-VERSION = "20261120"
-UPDATED = "2026-11-20"
+VERSION = "20261127"
+UPDATED = "2026-11-27"
 ORIGIN = "https://tactibeat.luopeike.com"
 TOPIC_FAQS = {
     'haptic-music-app': ['demos', 'saved'],
@@ -188,6 +188,10 @@ def store_button(label):
     return f'<a class="button primary app-store-button" href="{STORE}" rel="noopener"><img class="store-icon" src="../assets/app-store-icon.svg" alt="" aria-hidden="true" width="22" height="22">{escape(label)}</a>'
 
 
+def primary_download_label(page):
+    return next(a["text"] for a in page.links if a["href"] == STORE)
+
+
 class PageHead(HTMLParser):
     def __init__(self, source, title, description, graph, route):
         super().__init__(convert_charrefs=False)
@@ -250,17 +254,35 @@ def header(page, locale, route):
     nav = "".join(f'<a href="{escape(a["href"])}"' + (' aria-current="page"' if a["href"] == (route or "./") else "") + f'>{escape(a["text"])}</a>' for a in page.nav)
     options = "".join(f'<option value="../{key}/{route}"' + (' selected' if key == locale else '') + f'>{name}</option>' for key, name in LANGUAGES.items())
     fallback = "".join(link(f"../{key}/{route}", name) for key, name in LANGUAGES.items())
+    header_cta = (
+        f'<a class="button primary header-cta" href="{STORE}" rel="noopener" tabindex="-1">'
+        f'<img class="store-icon" src="../assets/app-store-icon.svg" alt="" aria-hidden="true" width="18" height="18">'
+        f'<span>{escape(primary_download_label(page))}</span></a>'
+        if not route else ""
+    )
     return f'''<a class="skip-link" href="#main-content">{escape(COPY[locale]["skip"])}</a>
-<header class="site-header"><div class="container topbar">
+<header class="site-header" data-scrolled="false" data-past-hero="false"><div class="topbar">
 <a class="brand" href="./"><img src="../assets/apple-touch-icon.png" alt="" aria-hidden="true" width="36" height="36"><span>TactiBeat</span></a>
 <nav class="nav" aria-label="TactiBeat">{nav}</nav>
+<div class="header-tools">
 <div class="language-picker topbar-language"><label class="sr-only" for="language-select">{escape(LANGUAGE_LABELS[locale])}</label>
 <select id="language-select" class="language-select" onchange="if (this.value) window.location.href = this.value;">{options}</select>
-<noscript><div class="language-noscript">{fallback}</div></noscript></div></div></header>'''
+<noscript><div class="language-noscript">{fallback}</div></noscript></div>{header_cta}
+</div></div></header>'''
 
 
-def footer(page):
-    return '<footer class="site-footer"><div class="container footer-inner"><a class="brand" href="./">TactiBeat</a><nav aria-label="TactiBeat">' + "".join(link(a["href"], a["text"]) for a in page.nav[1:]) + '</nav><span class="small">© TactiBeat</span></div></footer>'
+def footer(page, locale):
+    ui = COPY[locale]["ui"]
+    return (
+        f'<footer class="site-footer" data-close-label="{escape(ui["closeDialog"], quote=True)}"><div class="container footer-inner">'
+        '<a class="brand" href="./">TactiBeat</a>'
+        '<nav aria-label="TactiBeat">'
+        + "".join(link(a["href"], a["text"]) for a in page.nav[1:])
+        + '</nav><span class="small">© TactiBeat</span></div></footer>'
+        f'<button id="back-to-top" class="back-to-top" type="button" aria-label="{escape(ui["backToTop"])}">'
+        '<svg viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-track" cx="23" cy="23" r="20"></circle><circle class="ring-progress" cx="23" cy="23" r="20"></circle></svg>'
+        '<span class="back-to-top-arrow" aria-hidden="true">&#8593;</span></button>'
+    )
 
 
 def questions(locale, route):
@@ -271,11 +293,15 @@ def questions(locale, route):
 
 def faq_section(locale, route, home_page=False):
     c = PRODUCT[locale]
+    ui = COPY[locale]['ui']
     entries = ''.join(f'<details id="answer-{item["id"]}"><summary>{escape(item["q"])}</summary><p>{escape(item["a"])}</p></details>' for item in questions(locale, route))
-    content = f'<h2>{escape(c["faqHeading"])}</h2><div class="faq-list">{entries}</div>'
     if home_page:
-        return f'<section class="home-section"><div class="container reading">{content}</div></section>'
-    return f'<section class="section">{content}</section>'
+        return (
+            f'<section class="home-section band-tint" id="faq"><div class="container reading" data-reveal>'
+            f'<div class="section-heading"><p class="eyebrow">{escape(ui["faqEyebrow"])}</p><h2>{escape(c["faqHeading"])}</h2></div>'
+            f'<div class="faq-list">{entries}</div></div></section>'
+        )
+    return f'<section class="section"><h2>{escape(c["faqHeading"])}</h2><div class="faq-list">{entries}</div></section>'
 
 
 def presets_section(locale):
@@ -286,7 +312,7 @@ def presets_section(locale):
 
 
 def reference_intro(page, locale, title, lead, include_help=True):
-    download = next(a['text'] for a in page.links if a['href'] == STORE)
+    download = primary_download_label(page)
     help_link = link('help', page.nav[1]['text'], 'text-link') if include_help else ''
     return f'<section class="hero"><p class="kicker">TactiBeat</p><h1>{escape(title)}</h1><p class="lead">{escape(lead)}</p><div class="actions">{store_button(download)}{help_link}</div></section>'
 
@@ -355,13 +381,64 @@ def topic_title(locale, route):
 
 def home(page, locale):
     c = COPY[locale]
-    download = next(a["text"] for a in page.links if a["href"] == STORE)
-    medical = next(p["text"] for p in page.paragraphs if p["class"] in ("notice", "medical-note"))
-    compatibility = next(item['a'] for item in PRODUCT[locale]['faq'] if item['id'] == 'sources')
+    p = PRODUCT[locale]
+    ui = c["ui"]
+    download = primary_download_label(page)
+    medical = next(para["text"] for para in page.paragraphs if para["class"] in ("notice", "medical-note"))
+    compatibility = next(item['a'] for item in p['faq'] if item['id'] == 'sources')
     assets = ["analysis", "live", "stream"]
-    presets = ''.join(f'<li>{escape(name)}</li>' for name in METADATA[locale]['presets'])
-    modes = "".join(f'''<article class="mode"><div class="mode-title"><span class="mode-number">0{i + 1}</span><h3>{escape(title)}</h3></div>
-<p>{escape(description)}</p><a class="screen-link {assets[i]}" href="{screen_asset(locale, assets[i])}" aria-label="{escape(c['imageLabel'])}: {escape(title)}"><img src="{screen_asset(locale, assets[i])}" alt="{escape(title)}" width="1320" height="2868" loading="lazy" decoding="async"></a></article>''' for i, (title, description) in enumerate(c["modes"]))
+
+    hero_metrics = "".join(f'<li>{escape(item)}</li>' for item in ui["heroMetrics"])
+    hero_pattern = (0.94, 0.42, 0.24, 0.18, 0.72, 0.34, 0.20, 0.56, 0.98, 0.46,
+                    0.22, 0.16, 0.78, 0.38, 0.22, 0.62, 0.90, 0.40, 0.24, 0.20)
+    hero_bars = "".join(f'<span class="hero-pulse-bar" style="--bar-h:{v:.2f}"></span>' for v in hero_pattern)
+    hero_presets = "".join(
+        f'<button type="button" class="hero-preset-btn" data-hero-mode="{i}" '
+        f'aria-pressed="{"true" if i == 0 else "false"}">{escape(name)}</button>'
+        for i, name in enumerate(METADATA[locale]['presets'][:2])
+    )
+
+    mode_steps = "".join(
+        f'<article class="mode-step{" is-active" if i == 0 else ""}" data-mode-index="{i}" data-mode-key="{assets[i]}" data-reveal style="--stagger:{i}">'
+        f'<h3 class="mode-title"><button type="button" class="mode-step-trigger" aria-pressed="{"true" if i == 0 else "false"}" aria-describedby="mode-description-{i}">'
+        f'<span class="mode-number" aria-hidden="true">0{i + 1}</span><span>{escape(title)}</span><span class="mode-tag">{escape(ui["modeTags"][i])}</span></button></h3>'
+        f'<p id="mode-description-{i}">{escape(description)}</p></article>'
+        for i, (title, description) in enumerate(c["modes"])
+    )
+    mode_slides = "".join(
+        f'<div class="stage-slide{" is-active" if i == 0 else ""}" data-stage-index="{i}">'
+        f'<a class="screen-link {assets[i]}" href="{screen_asset(locale, assets[i])}" aria-label="{escape(c["imageLabel"])}: {escape(title)}">'
+        f'<img src="{screen_asset(locale, assets[i])}" alt="{escape(title)}" width="1320" height="2868" loading="lazy" decoding="async">'
+        f'<span class="screen-open-pill">{escape(c["imageLabel"])} <span class="screen-open-icon" aria-hidden="true">&#8599;</span></span></a></div>'
+        for i, (title, _) in enumerate(c["modes"])
+    )
+    mode_dots = "".join(
+        f'<button type="button" class="stage-dot{" is-active" if i == 0 else ""}" data-dot-index="{i}" aria-label="0{i + 1}: {escape(title)}" aria-pressed="{"true" if i == 0 else "false"}"></button>'
+        for i, (title, _) in enumerate(c["modes"])
+    )
+
+    preset_chips = "".join(
+        f'<li><button type="button" class="preset-chip" data-preset-index="{i}" data-hint="{escape(ui["presetHints"][i], quote=True)}" aria-pressed="{"true" if i == 0 else "false"}">{escape(name)}</button></li>'
+        for i, name in enumerate(METADATA[locale]['presets'])
+    )
+    feel_pattern = (0.92, 0.22, 0.45, 0.18, 0.78, 0.24, 0.42, 0.20,
+                    0.94, 0.22, 0.50, 0.18, 0.76, 0.26, 0.46, 0.22)
+    feel_beats = "".join(
+        f'<span class="feel-beat{" is-now" if i == 0 else ""}" style="--beat-h:{v:.2f}"></span>'
+        for i, v in enumerate(feel_pattern)
+    )
+    meter_defaults = (72, 62, 64)
+    feel_meters = "".join(
+        f'<div class="feel-meter"><div class="feel-meter-label"><span>{escape(label)}</span><span data-feel-value>{val}%</span></div>'
+        f'<div class="feel-meter-track"><div class="feel-meter-fill" data-feel-meter style="--meter:{val}%"></div></div></div>'
+        for label, val in zip(ui["feelMetrics"], meter_defaults)
+    )
+
+    step_cards = "".join(
+        f'<li class="step-card" data-reveal style="--stagger:{i}"><span class="step-num">0{i + 1}</span><p>{escape(step)}</p></li>'
+        for i, step in enumerate(p["steps"])
+    )
+
     routes = ["haptic-music-app", "music-vibration-app", "live-audio-haptics", "tactile-audio-accessibility"]
     resources = ""
     for route in routes:
@@ -369,22 +446,108 @@ def home(page, locale):
         if label is None:
             label = topic_title(locale, route)
         resources += link(route, label)
+
     return f'''{header(page, locale, '')}
 <main id="main-content">
-<section class="home-hero"><div class="container hero-copy"><h1>TactiBeat</h1>
-<p class="tagline">{escape(c['tagline'])}</p><p class="lead">{escape(PRODUCT[locale]['summary'])}</p>
-<div class="actions">{store_button(download)}{link('#modes', c['explore'], 'text-link')}</div>
-<figure class="hero-art"><img src="../assets/illustrations/sound-to-touch-v1.webp" alt="{escape(c['heroAlt'])}" width="2172" height="724" fetchpriority="high" decoding="async"><figcaption class="hero-caption">{escape(c['heroLabel'])}</figcaption></figure>
+<section class="home-hero"><div class="container hero-grid">
+<div class="hero-copy">
+<p class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span><span>{escape(ui["heroBadge"])}</span></p>
+<h1>TactiBeat</h1>
+<p class="tagline"><span class="tagline-accent">{escape(c['tagline'])}</span></p>
+<p class="lead">{escape(p['summary'])}</p>
+<div class="actions">{store_button(download)}{link('#modes', c['explore'], 'button secondary')}</div>
+<ul class="hero-metrics">{hero_metrics}</ul>
+</div>
+<div class="hero-stage">
+<div class="acoustic-stage" data-playing="true" data-hero-preset="0">
+<span class="acoustic-ripple" aria-hidden="true"></span>
+<div class="stage-header">
+<span class="stage-status"><span class="pulse-dot" aria-hidden="true"></span><span>{escape(ui["stageStatus"])}</span></span>
+<button type="button" class="stage-toggle" data-hero-toggle data-play-label="{escape(ui["stagePlay"], quote=True)}" data-pause-label="{escape(ui["stagePause"], quote=True)}" aria-pressed="true"><span class="stage-toggle-icon" aria-hidden="true"></span><span data-hero-toggle-label>{escape(ui["stagePause"])}</span></button>
+</div>
+<figure class="hero-art"><img src="../assets/illustrations/sound-to-touch-v1.webp" alt="{escape(c['heroAlt'])}" width="2172" height="724" fetchpriority="high" decoding="async">
+<div class="hero-pulse-strip" dir="ltr" aria-hidden="true">{hero_bars}</div>
+<figcaption class="hero-caption">{escape(c['heroLabel'])}</figcaption></figure>
+<div class="hero-preset-switch" role="group" aria-label="{escape(ui['tuneEyebrow'], quote=True)}">{hero_presets}</div>
+<button class="stage-tap-hint" type="button" data-hero-pulse>{escape(ui['heroTapHint'])}</button>
+</div>
+</div>
 </div></section>
-<section class="home-section modes-section" id="modes"><div class="container"><div class="section-heading"><h2>{escape(c['modeHeading'])}</h2></div>
-<div class="mode-grid">{modes}</div><p class="screen-note">{escape(c['screenNote'])}</p></div></section>
-<section class="home-section tuning-section"><div class="container tuning-grid"><div><h2>{escape(c['tuneHeading'])}</h2><p class="lead">{escape(c['tuneBody'])}</p><ul class="preset-list">{presets}</ul>{link('help', c['tuneLink'], 'text-link')}</div>
-<a class="tuning-image" href="{screen_asset(locale, 'tuning')}" aria-label="{escape(c['imageLabel'])}"><img src="{screen_asset(locale, 'tuning')}" alt="{escape(c['tuneAlt'])}" width="1320" height="2868" loading="lazy" decoding="async"></a></div></section>
-<section class="home-section compatibility"><div class="container reading"><h2>{escape(c['compatHeading'])}</h2><p>{escape(c['compatDevice'])}</p><p>{escape(compatibility)}</p><p class="medical-note">{escape(medical)}</p></div></section>
+
+<section class="home-section band-tint modes-section" id="modes"><div class="container">
+<div class="section-heading" data-reveal><p class="eyebrow">{escape(ui["modesEyebrow"])}</p><h2>{escape(c['modeHeading'])}</h2></div>
+<div class="modes-showcase" data-mode-showcase>
+<div class="mode-steps">{mode_steps}</div>
+<div class="mode-stage" data-active-mode="analysis" data-reveal style="--stagger:1">
+<div class="stage-viewport">{mode_slides}</div>
+<div class="stage-dots">{mode_dots}</div>
+</div>
+</div>
+<p class="screen-note">{escape(c['screenNote'])}</p>
+</div></section>
+
+<section class="home-section tuning-section" id="tuning" data-feel-lab><div class="container tuning-grid">
+<div class="tuning-controls" data-reveal>
+<p class="eyebrow">{escape(ui["tuneEyebrow"])}</p>
+<h2>{escape(c['tuneHeading'])}</h2>
+<p class="lead">{escape(c['tuneBody'])}</p>
+<ul class="preset-list preset-grid">{preset_chips}</ul>
+<div class="feel-lab">
+<div class="feel-lab-top">
+<div class="feel-preset-status" aria-live="polite" aria-atomic="true">
+<span class="feel-preset-name" data-feel-name>{escape(METADATA[locale]['presets'][0])}</span>
+<p class="feel-preset-hint" data-feel-hint>{escape(ui["presetHints"][0])}</p>
+</div>
+<div class="feel-actions">
+<button type="button" class="feel-btn pulse-trigger" data-feel-pulse>{escape(ui["pulseTap"])}</button>
+<button type="button" class="feel-btn" data-feel-play data-play-label="{escape(ui["stagePlay"], quote=True)}" data-pause-label="{escape(ui["stagePause"], quote=True)}" aria-pressed="true">{escape(ui["stagePause"])}</button>
+<button type="button" class="feel-btn" data-feel-sound aria-pressed="false" aria-label="{escape(ui["soundToggle"], quote=True)}" title="{escape(ui["soundToggle"], quote=True)}">&#9834;</button>
+</div>
+</div>
+<div class="feel-timeline" dir="ltr" aria-hidden="true">{feel_beats}</div>
+<div class="feel-meters">{feel_meters}</div>
+<p class="feel-note">{escape(ui["previewNote"])}</p>
+</div>
+{link('help', c['tuneLink'], 'text-link')}
+</div>
+<div class="tuning-stage" data-reveal style="--stagger:1">
+<span class="tuning-halo" aria-hidden="true"></span>
+<a class="tuning-image" href="{screen_asset(locale, 'tuning')}" aria-label="{escape(c['imageLabel'])}">
+<img src="{screen_asset(locale, 'tuning')}" alt="{escape(c['tuneAlt'])}" width="1320" height="2868" loading="lazy" decoding="async">
+<span class="screen-open-pill">{escape(c["imageLabel"])} <span class="screen-open-icon" aria-hidden="true">&#8599;</span></span>
+</a>
+</div>
+</div></section>
+
+<section class="home-section band-tint steps-section" id="steps"><div class="container">
+<div class="section-heading" data-reveal><p class="eyebrow">{escape(ui["stepsEyebrow"])}</p><h2>{escape(p['stepsHeading'])}</h2></div>
+<ol class="steps-grid">{step_cards}</ol>
+</div></section>
+
+<section class="home-section compatibility" id="compatibility"><div class="container">
+<div class="section-heading" data-reveal><p class="eyebrow">{escape(ui["compatEyebrow"])}</p><h2>{escape(c['compatHeading'])}</h2></div>
+<div class="compat-grid" data-reveal style="--stagger:1">
+<div class="compat-card"><h3>{escape(ui["compatTitles"][0])}</h3><p>{escape(c['compatDevice'])}</p></div>
+<div class="compat-card"><h3>{escape(ui["compatTitles"][1])}</h3><p>{escape(compatibility)}</p></div>
+</div>
+<p class="medical-note" data-reveal style="--stagger:2">{escape(medical)}</p>
+</div></section>
+
 {faq_section(locale, '', home_page=True)}
-<section class="home-section resources"><div class="container"><h2>{escape(c['resourcesHeading'])}</h2><div class="resource-links">{resources}</div></div></section>
-<section class="download-band"><div class="container"><img src="../assets/apple-touch-icon.png" alt="TactiBeat" width="64" height="64" loading="lazy"><h2>{escape(c['endHeading'])}</h2>{store_button(download)}</div></section>
-</main>{footer(page)}'''
+
+<section class="home-section resources" id="resources"><div class="container" data-reveal>
+<div class="section-heading"><p class="eyebrow">{escape(ui["resourcesEyebrow"])}</p><h2>{escape(c['resourcesHeading'])}</h2></div>
+<div class="resource-links">{resources}</div>
+</div></section>
+
+<section class="download-band"><div class="container">
+<div class="download-card" data-reveal>
+<img src="../assets/apple-touch-icon.png" alt="TactiBeat" width="72" height="72" loading="lazy">
+<h2>{escape(c['endHeading'])}</h2>
+{store_button(download)}
+</div>
+</div></section>
+</main>{footer(page, locale)}'''
 
 
 def main():
@@ -415,9 +578,10 @@ def main():
                 body = home(page, locale)
                 css = ' class="home-page"'
             else:
-                body = header(page, locale, path.stem) + '<main id="main-content" class="container document">' + breadcrumb(page, locale, title) + reference_content(page, locale, route) + '</main>' + footer(page)
+                body = header(page, locale, path.stem) + '<main id="main-content" class="container document">' + breadcrumb(page, locale, title) + reference_content(page, locale, route) + '</main>' + footer(page, locale)
                 css = ''
-            path.write_text(head + '<body' + css + '>\n' + body + '\n</body>\n</html>\n')
+            script_tag = f'<script defer src="../assets/site.js?v={VERSION}"></script>'
+            path.write_text(head + '<body' + css + '>\n' + body + '\n' + script_tag + '\n</body>\n</html>\n')
     ns, html_ns = 'http://www.sitemaps.org/schemas/sitemap/0.9', 'http://www.w3.org/1999/xhtml'
     ET.register_namespace('', ns)
     ET.register_namespace('xhtml', html_ns)

@@ -14,7 +14,7 @@ SCENES = {'analysis': 'compare', 'tuning': 'feel-check', 'live': 'test-haptic', 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--raw-root', type=Path, default=ROOT.parent / 'maestro_screenshots')
-    parser.add_argument('locales', nargs='+', choices=('ar', 'hi', 'ru'))
+    parser.add_argument('locales', nargs='+', choices=('ar', 'hi', 'ru', 'tr', 'pl'))
     args = parser.parse_args()
     paths = {
         ROOT / 'assets/screens' / locale / f'{scene}.webp':

@@ -4,7 +4,7 @@
   "bundle_id": "com.luopeike.HapticMusic",
   "source": "Local App metadata and localization catalog; not proof of App Store publication",
   "source_sha256": {
-    "HapticMusic/Localizable.xcstrings": "79e32cfe4e3795d352cc4b563e8ac6ac08e887b1c7881dd0ee2f7ff429aab62b",
+    "HapticMusic/Localizable.xcstrings": "cf8700c84479bf9b32bde9a5f4ff036ae449ffc30c6997899ebd2fb8bdd9d427",
     "fastlane/metadata_ios/en-US/name.txt": "41aab35c93ccf4330aa09efe6c07b697c0babdda36da41b93118aa694daf3d66",
     "fastlane/metadata_ios/en-US/subtitle.txt": "ff8553adf77874d2dbb729996919cd0ef5b014fce2b6c7372e4b8ae985b19107",
     "fastlane/metadata_ios/en-US/description.txt": "b346c7450cd24805d31c967e70dbc0b0493e8e965866c738bb38f5b22324698d",
@@ -48,7 +48,15 @@
     "fastlane/metadata_ios/ru/name.txt": "68e0ad34298c01e8cccc1d850bf7181b8c1b88e2f921bf6ab4d0ccec8226f5e1",
     "fastlane/metadata_ios/ru/subtitle.txt": "dfc6088c36f59e8f74eee0ee9f6c0d46b8ed8f4670eaece0700fc33dd792f8fe",
     "fastlane/metadata_ios/ru/description.txt": "f28f8ddf9a744da96ceb5fe51dfb403556f49fe30eaac0a032469d16e44a735d",
-    "fastlane/metadata_ios/ru/promotional_text.txt": "3e5e6d269a001f3e9d84fed81eddfd82eb2cb9377ebd6deff37047baf69190be"
+    "fastlane/metadata_ios/ru/promotional_text.txt": "3e5e6d269a001f3e9d84fed81eddfd82eb2cb9377ebd6deff37047baf69190be",
+    "fastlane/metadata_ios/tr/name.txt": "980aab8018401597e4bc41646362e99d0d8dfb59bf10f081483ec848496edee7",
+    "fastlane/metadata_ios/tr/subtitle.txt": "3e69067e0beffa8d76c34c851311debabfe1ec6ee0db352dfdb1fd922fccd5a4",
+    "fastlane/metadata_ios/tr/description.txt": "b2bcb2aad8d5d1297b971b64085a28d4fc7809342b91ce4ffd9175a7ea6d011a",
+    "fastlane/metadata_ios/tr/promotional_text.txt": "b3cc51352aa465a03feec6ee06585fb702bc3ba18a11e5ac1e45af67b9141605",
+    "fastlane/metadata_ios/pl/name.txt": "2ffbc1c5d3426a970665b24408f32566f2d65c132620b3556eceb61b32dc3dd7",
+    "fastlane/metadata_ios/pl/subtitle.txt": "8c5b7daebb5d1f5927f14bffd47328f32dd599b5ca528af848ff3b9e0066527a",
+    "fastlane/metadata_ios/pl/description.txt": "dae428a3ede8128acedece7b7b99f19e73e3d3686a22263ad04526dc4664224b",
+    "fastlane/metadata_ios/pl/promotional_text.txt": "26cd4c4647d1b4252da4e4ef447097d93fa770e5aafd7db6105ff98ee317d5ef"
   },
   "locales": {
     "en-US": {
@@ -258,6 +266,44 @@
         "feelCheck": "Проверка ощущений",
         "testHaptic": "Пробная вибрация",
         "pocketMode": "Карманный режим"
+      }
+    },
+    "tr": {
+      "name": "TactiBeat: Müzik ve Titreşim",
+      "subtitle": "Ritim, bas ve canlı ses hissi",
+      "description": "Uyumlu bir iPhone'da müziğin ritmini ve basını titreşim olarak hissedin. Yerleşik «Epik Nabız» demosuyla başlayın; parçayı analiz edip «Dengeli Miks» ile oynatın, ardından «Derin Bas» ön ayarını seçip aynı girişi baştan yeniden dinleyin. Dört demo da uygulamanın içinde hazırdır; ek indirme gerekmez.\n\nRitmi hissetmenin üç yolu\n• Dosya Analizi: Uyumlu yerel ses veya video dosyalarını içe aktarın ya da doğrudan bağlantıdan indirin. Analiz aygıt üzerinde yapılır. Dalga formunu ve oluşturulan dokunsal deseni kaydedip çevrimdışı olarak tekrar oynatın.\n• Canlı Ses: Mikrofonu açmadan önce «Dokunsalı Test Et» ile titreşimi deneyin. Çevredeki müziği ve sesi gerçek zamanlı dokunsal darbelere dönüştürmek için mikrofonu yalnızca istediğinizde açın. Daha sade bir görünüm için Cep Modu'nu kullanın.\n• Radyo Yayını: Uyumlu doğrudan ses veya video yayın bağlantılarını oynatın ve ritmi anlık olarak hissedin. HLS bağlantıları yalnızca oynatmayı destekler, gerçek zamanlı dokunsal analiz yapmaz.\n\nHissi kendinize göre ayarlayın\nAltı eşleme ön ayarından birini seçin; şiddet, hassasiyet, yoğunluk ve zamanlama kaymasını düzenleyin. Oynatma sırasında «His Kontrolü», tüm parça için oluşturulan desenin şiddet, yoğunluk ve keskinlik özetini oynatma konumundaki tahmini ses etkinliğinden ayrı gösterir. Bu değerler aygıtta ölçülen gerçek titreşim değildir.\n\nTactiBeat başka uygulamaların içindeki sesi yakalamaz ve korumalı müzik servisi yayınlarını desteklemez.\n\nDokunsal çıkış için Taptic Engine destekli uyumlu bir iPhone gerekir. Canlı Ses modu mikrofon izni gerektirir. Titreşim perdeyi, sözleri veya tınıyı tam olarak koruyamaz; bu nedenle uygulama zamanlama, vuruş ve ritim hissine odaklanır. TactiBeat tıbbi bir aygıt değildir; işitme cihazlarının, koklear implantların, klinik bakımın veya profesyonel tavsiyenin yerini almaz.",
+      "promotional_text": "Epik Nabız ile başlayın. Aynı girişi Dengeli Miks ve Derin Bas ile karşılaştırın; uyumlu iPhone'da mikrofonu açmadan dokunsalı test edin.",
+      "presets": [
+        "Dengeli Miks",
+        "Derin Bas",
+        "Vuruş Odaklı",
+        "Net Detaylar",
+        "Doku Hissi",
+        "Ses ve Melodi"
+      ],
+      "labels": {
+        "feelCheck": "His Kontrolü",
+        "testHaptic": "Dokunsalı Test Et",
+        "pocketMode": "Cep Modu"
+      }
+    },
+    "pl": {
+      "name": "TactiBeat: Muzyka i Wibracje",
+      "subtitle": "Poczuj rytm, bas i dźwięk",
+      "description": "Poczuj rytm i bas jako wibracje na zgodnym iPhonie. Zacznij od wbudowanego demo «Epicki puls»: przeanalizuj utwór i odtwórz go z ustawieniem «Zbalansowany miks», a potem wybierz «Głęboki bas» i uruchom ten sam początek jeszcze raz. Wszystkie cztery utwory demo są w aplikacji i nie wymagają pobierania.\n\nTrzy sposoby odczuwania rytmu\n• Analiza pliku: Zaimportuj zgodny lokalny plik audio lub wideo albo pobierz go z bezpośredniego adresu URL. Analiza odbywa się na urządzeniu. Zapisz falę dźwiękową oraz wygenerowany wzór wibracji i odtwarzaj je później offline.\n• Dźwięk na żywo: Wypróbuj «Testuj wibracje» przed włączeniem mikrofonu. Uruchom mikrofon tylko wtedy, gdy chcesz zamienić dźwięki otoczenia w impulsy w czasie rzeczywistym. Tryb kieszonkowy upraszcza widok podczas słuchania.\n• Strumień radiowy: Odtwarzaj zgodne bezpośrednie linki audio i wideo, czując rytm w trakcie słuchania. Linki HLS obsługują wyłącznie odtwarzanie, bez analizy wibracji na żywo.\n\nDopasuj odczucia do siebie\nWybierz jedno z sześciu ustawień mapowania i dostosuj intensywność, czułość, gęstość oraz przesunięcie czasowe. «Podgląd odczuć» oddzielnie podsumowuje intensywność, gęstość i ostrość wzoru dla całego utworu oraz szacowaną aktywność dźwięku w bieżącej pozycji odtwarzania — nie jest to pomiar drgań telefonu.\n\nTactiBeat nie przechwytuje dźwięku z innych aplikacji i nie obsługuje chronionych strumieni serwisów muzycznych.\n\nWyjście wibracji wymaga zgodnego iPhone’a z silnikiem Taptic Engine. Tryb Dźwięk na żywo wymaga dostępu do mikrofonu. Wibracje nie oddają wiernie wysokości dźwięku, słów ani barwy, dlatego aplikacja skupia się na wyczuciu czasu, pulsie i rytmie. TactiBeat nie jest wyrobem medycznym i nie zastępuje aparatów słuchowych, implantów ślimakowych ani opieki specjalistycznej.",
+      "promotional_text": "Zacznij od utworu Epicki puls. Porównaj Zbalansowany miks i Głęboki bas na tym samym wstępie lub przetestuj wibracje przed włączeniem mikrofonu.",
+      "presets": [
+        "Zbalansowany miks",
+        "Głęboki bas",
+        "Akcent na rytm",
+        "Wyraźne detale",
+        "Faktura dotyku",
+        "Głos i melodia"
+      ],
+      "labels": {
+        "feelCheck": "Podgląd odczuć",
+        "testHaptic": "Testuj wibracje",
+        "pocketMode": "Tryb kieszonkowy"
       }
     }
   }

@@ -845,5 +845,159 @@
       "closeDialog": "이미지 미리보기 닫기",
       "heroTapHint": "무대를 클릭해 펄스 파동을 확인하세요"
     }
+  },
+  "tr": {
+    "skip": "İçeriğe geç",
+    "tagline": "Ritmi yalnızca duymayın, dokunarak hissedin.",
+    "explore": "Üç modu keşfedin",
+    "heroAlt": "Ses dalgasının dokunsal nabızlara dönüşümünü gösteren kavramsal çizim",
+    "heroLabel": "Sesten dokunuşa · Kavramsal çizim",
+    "imageLabel": "Uygulama ekran görüntüsünü aç",
+    "modeHeading": "Sesinizi hissetmenin üç yolu.",
+    "modes": [
+      [
+        "Ses ve video dosyaları",
+        "Bir dosya içe aktarın veya yerleşik bir demoyu deneyin. Bir kez analiz edip sonucu kaydedin; ritmi eşzamanlı titreşimlerle dilediğiniz zaman tekrar oynatın."
+      ],
+      [
+        "Canlı Ses",
+        "Çevredeki ses seviyesini izleyin ve mikrofonu açmadan önce uyumlu bir iPhone'da dokunsalı test edin."
+      ],
+      [
+        "Radyo Yayını",
+        "Uyumlu bir doğrudan ses veya video yayın bağlantısı oynatın. HLS yalnızca oynatmayı destekler."
+      ]
+    ],
+    "screenNote": "Uygulamanın gerçek Türkçe ekran görüntüleri; canlı ses ve yayın etkinliği demo verileriyle gösterilmiştir.",
+    "tuneHeading": "Daha derin bas. Daha net vuruşlar. Seçim sizin.",
+    "tuneBody": "Altı ön ayardan birini seçin; şiddet, hassasiyet, yoğunluk ve zamanlamayı dilediğiniz gibi ayarlayın. Kaydedilen sonuçlar kendi ayarlarını korur.",
+    "tuneLink": "Ayarları inceleyin",
+    "tuneAlt": "Demo oynatılırken TactiBeat His Kontrolü görünümü",
+    "compatHeading": "Oynatmadan önce bilmeniz gerekenler.",
+    "compatDevice": "Dokunsal çıkış için Taptic Engine destekli uyumlu bir iPhone gerekir. iPad'de sesi çalıp analizi görebilirsiniz ancak iPhone ile aynı titreşim donanımını varsaymayın.",
+    "resourcesHeading": "Daha yakından inceleyin",
+    "endHeading": "Epik Nabız ile ilk ritminizi hissedin.",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 dinleme modu",
+        "6 dokunsal ön ayar",
+        "4 yerleşik demo"
+      ],
+      "stageStatus": "Ses → Dokunuş · Önizleme",
+      "stagePlay": "Nabzı başlat",
+      "stagePause": "Duraklat",
+      "modesEyebrow": "Üç dinleme yolu",
+      "modeTags": [
+        "Çevrimdışı tekrar",
+        "Mikrofon",
+        "Doğrudan URL"
+      ],
+      "tuneEyebrow": "Dokunsal his laboratuvarı",
+      "feelMetrics": [
+        "Şiddet",
+        "Yoğunluk",
+        "Keskinlik"
+      ],
+      "presetHints": [
+        "Günlük parçalar ve ilk karşılaştırmalar için dengeli başlangıç.",
+        "Kick davulları ve bas geçişlerini öne çıkaran daha dolgun alt frekans.",
+        "Ritmi dokunarak takip etmeyi kolaylaştıran net aralıklı vuruşlar.",
+        "İnce perküsyonları ve keskin başlangıçları belirginleştiren net tepki.",
+        "Sert vuruşlar fazla yoğun geldiğinde daha yumuşak ve ince dokunsal doku.",
+        "Vokal ve melodi hareketini takip eden akıcı geçişler."
+      ],
+      "previewNote": "Örnek ritim önizlemesidir — aygıtta ölçülen titreşim değildir.",
+      "stepsEyebrow": "Hızlı başlangıç",
+      "compatEyebrow": "Oynatmadan önce",
+      "faqEyebrow": "SSS",
+      "resourcesEyebrow": "Ayrıntılı rehberler",
+      "backToTop": "Yukarı çık",
+      "pulseTap": "Nabzı dene",
+      "soundToggle": "İsteğe bağlı vuruş sesi",
+      "compatTitles": [
+        "Aygıt donanımı",
+        "Kaynaklar ve sınırlar"
+      ],
+      "closeDialog": "Görüntü önizlemesini kapat",
+      "heroTapHint": "Nabız dalgası için sahneye dokunun"
+    }
+  },
+  "pl": {
+    "skip": "Przejdź do treści",
+    "tagline": "Nie tylko słuchaj rytmu. Poczuj go dotykiem.",
+    "explore": "Poznaj trzy tryby",
+    "heroAlt": "Ilustracja koncepcyjna fali dźwiękowej zamieniającej się w impulsy wibracji",
+    "heroLabel": "Od dźwięku do dotyku · Ilustracja koncepcyjna",
+    "imageLabel": "Otwórz zrzut ekranu aplikacji",
+    "modeHeading": "Twój dźwięk. Trzy sposoby, by go poczuć.",
+    "modes": [
+      [
+        "Pliki audio i wideo",
+        "Zaimportuj plik lub otwórz wbudowane demo. Przeanalizuj raz, zapisz wynik i odtwarzaj zsynchronizowany rytm w dowolnej chwili."
+      ],
+      [
+        "Dźwięk na żywo",
+        "Obserwuj poziom dźwięków otoczenia i przetestuj wibracje na zgodnym iPhonie, zanim włączysz mikrofon."
+      ],
+      [
+        "Strumień radiowy",
+        "Odtwarzaj zgodny bezpośredni link audio lub wideo. HLS obsługuje wyłącznie odtwarzanie."
+      ]
+    ],
+    "screenNote": "Prawdziwe ekrany aplikacji po polsku; aktywność na żywo i strumienia korzysta z danych demonstracyjnych.",
+    "tuneHeading": "Głębszy bas. Wyraźniejszy rytm. Twój wybór.",
+    "tuneBody": "Wybierz jedno z sześciu ustawień i dopasuj intensywność, czułość, gęstość oraz przesunięcie czasowe. Zapisane wyniki zachowują własne ustawienia.",
+    "tuneLink": "Poznaj ustawienia",
+    "tuneAlt": "Podgląd odczuć w TactiBeat podczas odtwarzania demo",
+    "compatHeading": "Warto wiedzieć przed odtwarzaniem.",
+    "compatDevice": "Wyjście wibracji wymaga zgodnego iPhone’a z silnikiem Taptic Engine. Na iPadzie możesz odtwarzać dźwięk i przeglądać analizę, ale bez założenia równoważnej haptyki.",
+    "resourcesHeading": "Dowiedz się więcej",
+    "endHeading": "Zacznij od demo Epicki puls.",
+    "ui": {
+      "heroBadge": "iPhone · Taptic Engine",
+      "heroMetrics": [
+        "3 tryby słuchania",
+        "6 ustawień wibracji",
+        "4 wbudowane dema"
+      ],
+      "stageStatus": "Dźwięk → Dotyk · Podgląd",
+      "stagePlay": "Uruchom puls",
+      "stagePause": "Wstrzymaj",
+      "modesEyebrow": "Trzy ścieżki słuchania",
+      "modeTags": [
+        "Odtwarzanie offline",
+        "Mikrofon",
+        "Bezpośredni URL"
+      ],
+      "tuneEyebrow": "Laboratorium wibracji",
+      "feelMetrics": [
+        "Intensywność",
+        "Gęstość",
+        "Ostrość"
+      ],
+      "presetHints": [
+        "Uniwersalny balans do codziennych utworów i pierwszych porównań.",
+        "Mocniejszy dół pasma podkreślający stopę perkusji i linie basu.",
+        "Wyraźnie oddzielone akcenty ułatwiające śledzenie rytmu dotykiem.",
+        "Ostrzejsze transjenty wydobywające drobne instrumenty perkusyjne.",
+        "Delikatniejsza, drobniejsza faktura dotyku przy gęstych nagraniach.",
+        "Płynniejsze przejścia podążające za linią wokalu i melodii."
+      ],
+      "previewNote": "Ilustracyjny podgląd rytmu — nie jest to pomiar drgań urządzenia.",
+      "stepsEyebrow": "Szybki start",
+      "compatEyebrow": "Zanim naciśniesz Play",
+      "faqEyebrow": "FAQ",
+      "resourcesEyebrow": "Szczegółowe przewodniki",
+      "backToTop": "Powrót na górę",
+      "pulseTap": "Wypróbuj impuls",
+      "soundToggle": "Opcjonalny dźwięk rytmu",
+      "compatTitles": [
+        "Wymagania sprzętowe",
+        "Źródła i ograniczenia"
+      ],
+      "closeDialog": "Zamknij podgląd obrazu",
+      "heroTapHint": "Kliknij scenę, aby wywołać falę impulsu"
+    }
   }
 }

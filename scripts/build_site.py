@@ -17,14 +17,14 @@ LANGUAGES = {"en-US": "English", "zh-Hans": "简体中文", "zh-Hant": "繁體�
 LANGUAGE_LABELS = {"en-US": "Choose language", "zh-Hans": "选择语言", "zh-Hant": "選擇語言", "ja": "言語を選択", "ko": "언어 선택", "de-DE": "Sprache wählen", "fr-FR": "Choisir la langue", "es-ES": "Elegir idioma"}
 BREADCRUMB_LABELS = {'en-US': 'Breadcrumb', 'zh-Hans': '当前位置', 'zh-Hant': '目前位置', 'ja': '現在の位置', 'ko': '현재 위치', 'de-DE': 'Brotkrümelnavigation', 'fr-FR': 'Fil d’Ariane', 'es-ES': 'Ruta de navegación'}
 NEW_PAGES = json.loads((ROOT / 'content/localized-pages.json').read_text())
-LANGUAGES.update({'ar': 'العربية', 'hi': 'हिन्दी', 'ru': 'Русский'})
-LANGUAGE_LABELS.update({'ar': 'اختر اللغة', 'hi': 'भाषा चुनें', 'ru': 'Выбрать язык'})
-BREADCRUMB_LABELS.update({'ar': 'مسار التنقل', 'hi': 'नेविगेशन पथ', 'ru': 'Путь навигации'})
+LANGUAGES.update({'ar': 'العربية', 'hi': 'हिन्दी', 'ru': 'Русский', 'tr': 'Türkçe', 'pl': 'Polski'})
+LANGUAGE_LABELS.update({'ar': 'اختر اللغة', 'hi': 'भाषा चुनें', 'ru': 'Выбрать язык', 'tr': 'Dil seçin', 'pl': 'Wybierz język'})
+BREADCRUMB_LABELS.update({'ar': 'مسار التنقل', 'hi': 'नेविगेशन पथ', 'ru': 'Путь навигации', 'tr': 'Gezinme yolu', 'pl': 'Ścieżka nawigacji'})
 HREFLANG = {'en-US': 'en', 'de-DE': 'de', 'fr-FR': 'fr', 'es-ES': 'es'}
 RTL = {'ar'}
 STORE = "https://apps.apple.com/app/id6769032242"
-VERSION = "20261127"
-UPDATED = "2026-11-27"
+VERSION = "20261214"
+UPDATED = "2026-12-14"
 ORIGIN = "https://tactibeat.luopeike.com"
 TOPIC_FAQS = {
     'haptic-music-app': ['demos', 'saved'],

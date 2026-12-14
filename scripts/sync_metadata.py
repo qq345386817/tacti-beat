@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = {'en-US': 'en', 'zh-Hans': 'zh-Hans', 'zh-Hant': 'zh-Hant',
            'ja': 'ja', 'ko': 'ko', 'de-DE': 'de', 'fr-FR': 'fr', 'es-ES': 'es',
-           'ar': 'ar', 'hi': 'hi', 'ru': 'ru'}
+           'ar': 'ar', 'hi': 'hi', 'ru': 'ru', 'tr': 'tr', 'pl': 'pl'}
 STORE_LOCALES = {'ar': 'ar-SA'}
 FIELDS = {'name': 30, 'subtitle': 30, 'description': 4000, 'promotional_text': 170}
 PRESETS = ['Balanced Mix', 'Deep Bass', 'Beat Focus', 'Crisp Detail', 'Texture Feel', 'Voice & Melody']

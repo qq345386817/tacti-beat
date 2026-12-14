@@ -454,5 +454,309 @@
         ]
       ]
     }
+  },
+  "tr": {
+    "nav": [
+      "Ana Sayfa",
+      "Yardım",
+      "Destek",
+      "Gizlilik"
+    ],
+    "download": "App Store'dan İndir",
+    "ogLocale": "tr_TR",
+    "effective": "Yürürlük tarihi: 19 Ağustos 2026",
+    "notice": "TactiBeat tıbbi bir aygıt değildir; işitme cihazlarının, koklear implantların, klinik bakımın veya profesyonel tavsiyenin yerini almaz.",
+    "titles": {
+      "": [
+        "TactiBeat",
+        "iPhone'da müziğin ritmini dokunsal titreşimlere dönüştüren uygulama."
+      ],
+      "help": [
+        "Yardım Merkezi | TactiBeat",
+        "Dosya içe aktarma, yerleşik demolar ve dokunsal ayar rehberi."
+      ],
+      "support": [
+        "TactiBeat Destek",
+        "Dosya içe aktarma, oynatma ve dokunsal titreşim konularında yardım alın."
+      ],
+      "privacy-policy": [
+        "TactiBeat Gizlilik Politikası",
+        "TactiBeat'in medyayı aygıtta nasıl işlediğini ve hizmet için hangi anonim verileri gönderdiğini öğrenin."
+      ],
+      "haptic-music-app": [
+        "iPhone için Dokunsal Müzik Uygulaması | TactiBeat",
+        "Müziği aygıtta analiz edin ve dokunsal deseni kaydedin."
+      ],
+      "music-vibration-app": [
+        "Müzikle Titreşim Uygulaması | TactiBeat",
+        "iPhone titreşimini ritim ve basa göre ayarlayın."
+      ],
+      "live-audio-haptics": [
+        "Canlı Ses Dokunsalı | TactiBeat",
+        "Çevredeki sesi ve uyumlu doğrudan yayınları titreşimle takip edin."
+      ],
+      "tactile-audio-accessibility": [
+        "Dokunsal Ritim Erişilebilirliği | TactiBeat",
+        "iPhone'da ritmi dokunarak keşfetmenin sınırları ve olanakları."
+      ]
+    },
+    "sections": {
+      "support": [
+        [
+          "E-posta ile destek",
+          "Sorunun kısa bir açıklamasını, aygıt modelinizi ve oynatmaya çalıştığınız içeriği cameoshell09@gmail.com adresine gönderin."
+        ],
+        [
+          "Geri bildirim",
+          "Hata bildirimlerini ve önerileri memnuniyetle karşılıyoruz. Özellikle ritmi çok net veya belirsiz hissedilen parça örnekleri faydalıdır."
+        ],
+        [
+          "Yazmadan önce",
+          "Yerleşik bir demoyu deneyin, yoğun seslerde yoğunluğu düşürün ve sistem ayarlarında dokunsal geri bildirimin açık olduğunu doğrulayın."
+        ]
+      ],
+      "privacy-policy": [
+        [
+          "Genel bakış",
+          "TactiBeat, dalga formu önizlemesi ve dokunsal darbeler oluşturmak için içe aktarılan sesi ve videodan ayıklanan sesi aygıt üzerinde yerel olarak analiz eder."
+        ],
+        [
+          "Topladığımız bilgiler",
+          "Hesap gerekmez. Uygulama çalışmak için adınızı, e-posta adresinizi veya profil bilgilerinizi istemez."
+        ],
+        [
+          "Ses ve video dosyaları",
+          "İçe aktarılan ses ve videodan çıkarılan ses aygıtınızda işlenir; analiz için sunucularımıza yüklenmez."
+        ],
+        [
+          "Oluşturulan dokunsal veriler",
+          "Uygulama, oynatmayı hızlandırmak için dalga formu önizlemelerini, darbeleri, zamanlama ve stil ayarlarını aygıtta yerel olarak saklayabilir."
+        ],
+        [
+          "Yerleşik demolar",
+          "Dört demo parçası uygulamaya dahildir ve ağdan indirme gerektirmez. Kaynak bağlantıları yalnızca siz seçtiğinizde ilgili web sitesini açar."
+        ],
+        [
+          "Anonim ürün analitiği",
+          "TactiBeat, uygulama açılışları ile içe aktarma, analiz, oynatma, Canlı Ses veya Yayın işlemlerinin başarı/hata durumları gibi birinci taraf anonim kullanım ve güvenilirlik olayları gönderir. Veriler rastgele kurulum ve oturum kimlikleri, uygulama ve derleme sürümleri, işletim sistemi sürümü, dil, kaynak kategorisi ve süre aralığı içerebilir. Kurulum ve oturum kimlikleri veritabanına kaydedilmeden önce HMAC ile özetlenir. Olay veritabanında içe aktarılan medya, ses, mikrofon kayıtları, dosya adları, kaynak URL'leri, serbest metin, hesap bilgisi veya IP adresi bulunmaz. Cloudflare hizmet ve veritabanı altyapısını sağlar ve hizmeti sunup korumak için standart ağ isteği bilgilerini işler. Bu veriler reklam veya uygulamalar arası takip için kullanılmaz."
+        ],
+        [
+          "İletişim",
+          "Desteğe e-posta gönderdiğinizde yanıt vermek için paylaştığınız adresi ve mesaj içeriğini alırız."
+        ],
+        [
+          "Tıbbi uyarı",
+          "TactiBeat tıbbi bir aygıt değildir; işitme cihazlarının, koklear implantların, klinik bakımın veya profesyonel tavsiyenin yerini almaz."
+        ]
+      ],
+      "haptic-music-app": [
+        [
+          "Müzik dosyaları",
+          "Yerel ses dosyalarını içe aktarın ve eşleşen dokunsal darbelerle dalga formunu görüntüleyin."
+        ],
+        [
+          "Sesli videolar",
+          "Videoları açın ve izlerken ritmi dokunarak hissedin."
+        ],
+        [
+          "Kayıtlı dokunsallar",
+          "Aynı dosyayı yeniden işlemeden tekrar oynatmak için analiz sonuçlarını kaydedin."
+        ]
+      ],
+      "music-vibration-app": [
+        [
+          "Ayrı nabızlar",
+          "Sürekli tekdüze titreşim yerine okunabilir aralıklı vuruşlar hissedin."
+        ],
+        [
+          "Ritim veya bas odağı",
+          "Güçlü vuruşları, derin bası veya ince dokuyu öne çıkaran altı ön ayardan seçin."
+        ],
+        [
+          "Şiddet ve zamanlama",
+          "Şiddet, hassasiyet, yoğunluk ve zamanlama kaymasını parçanıza göre ayarlayın."
+        ]
+      ],
+      "live-audio-haptics": [
+        [
+          "Mikrofondan dokunsal",
+          "İzin verdikten sonra çevredeki müziği ve sesleri gerçek zamanlı hissedin."
+        ],
+        [
+          "Doğrudan yayınlar",
+          "Uyumlu doğrudan ses/video URL'lerinin etkinliğini takip edin. HLS yalnızca oynatmayı destekler."
+        ],
+        [
+          "Ortak ayarlar",
+          "Canlı Ses ve yayınlar için şiddet, hassasiyet, yoğunluk ve eşleme ön ayarını düzenleyin."
+        ]
+      ],
+      "tactile-audio-accessibility": [
+        [
+          "Dokunarak ritim",
+          "Zamanlamayı, darbeler arasındaki boşlukları ve belirgin enerji değişimlerini izleyin."
+        ],
+        [
+          "Görsel analiz",
+          "Dalga formunu, darbe zamanlamasını, şiddetini ve keskinliğini ekranda görün."
+        ],
+        [
+          "Aygıt içi işlem",
+          "Yerel dosyaları aygıtta analiz edin ve dokunsal sonuçları yerel olarak saklayın."
+        ]
+      ]
+    }
+  },
+  "pl": {
+    "nav": [
+      "Strona główna",
+      "Pomoc",
+      "Wsparcie",
+      "Prywatność"
+    ],
+    "download": "Pobierz z App Store",
+    "ogLocale": "pl_PL",
+    "effective": "Data wejścia w życie: 19 sierpnia 2026 r.",
+    "notice": "TactiBeat nie jest wyrobem medycznym i nie zastępuje aparatów słuchowych, implantów ślimakowych, opieki klinicznej ani porady specjalisty.",
+    "titles": {
+      "": [
+        "TactiBeat",
+        "Aplikacja zamieniająca rytm muzyki na wibracje na iPhonie."
+      ],
+      "help": [
+        "Centrum pomocy | TactiBeat",
+        "Przewodnik po imporcie plików, wbudowanych demach i ustawieniach wibracji."
+      ],
+      "support": [
+        "Wsparcie TactiBeat",
+        "Pomoc w zakresie importu plików, odtwarzania i wibracji."
+      ],
+      "privacy-policy": [
+        "Polityka prywatności TactiBeat",
+        "Jak TactiBeat przetwarza multimedia na urządzeniu i jakie anonimowe dane wysyła dla działania usługi."
+      ],
+      "haptic-music-app": [
+        "Aplikacja muzyki haptycznej na iPhone | TactiBeat",
+        "Analizuj muzykę lokalnie i zapisuj wzory wibracji."
+      ],
+      "music-vibration-app": [
+        "Wibracje w rytm muzyki na iPhone | TactiBeat",
+        "Dopasuj wibracje iPhone’a do rytmu i basu."
+      ],
+      "live-audio-haptics": [
+        "Wibracje z dźwięku na żywo | TactiBeat",
+        "Śledź dźwięki otoczenia i zgodne strumienie przez wibracje."
+      ],
+      "tactile-audio-accessibility": [
+        "Dotykowe odczuwanie rytmu | TactiBeat",
+        "Możliwości i ograniczenia wibracji dla odbioru rytmu na iPhonie."
+      ]
+    },
+    "sections": {
+      "support": [
+        [
+          "Wsparcie e-mail",
+          "Napisz na adres cameoshell09@gmail.com, podając krótki opis problemu, model urządzenia oraz materiał, który próbujesz odtworzyć."
+        ],
+        [
+          "Opinie i sugestie",
+          "Chętnie przyjmujemy zgłoszenia błędów i uwagi — szczególnie przykłady nagrań, w których rytm jest wyjątkowo wyraźny lub słabo wyczuwalny."
+        ],
+        [
+          "Zanim napiszesz",
+          "Sprawdź wbudowane demo, obniż gęstość przy bardzo bogatym brzmieniu i upewnij się, że haptyka systemowa jest włączona."
+        ]
+      ],
+      "privacy-policy": [
+        [
+          "Przegląd",
+          "TactiBeat lokalnie analizuje zaimportowane pliki audio oraz dźwięk wyodrębniony z wideo, aby tworzyć podgląd fali dźwiękowej i impulsy wibracji."
+        ],
+        [
+          "Jakie dane zbieramy",
+          "Konto nie jest wymagane. Aplikacja nie prosi o imię, adres e-mail ani dane profilu."
+        ],
+        [
+          "Pliki audio i wideo",
+          "Zaimportowane audio i dźwięk z wideo są przetwarzane na Twoim urządzeniu i nie są wysyłane na nasze serwery do analizy."
+        ],
+        [
+          "Wygenerowane dane wibracji",
+          "Aplikacja może lokalnie przechowywać podglądy fal, impulsy oraz ustawienia czasu i stylu, aby przyspieszyć kolejne odtwarzanie."
+        ],
+        [
+          "Wbudowane dema",
+          "Cztery utwory demo znajdują się w aplikacji i nie wymagają pobierania z sieci. Linki do źródeł otwierają strony zewnętrzne tylko na Twoje życzenie."
+        ],
+        [
+          "Anonimowa analityka produktu",
+          "TactiBeat wysyła własne anonimowe zdarzenia użycia i niezawodności, takie jak uruchomienia aplikacji oraz powodzenie lub błąd importu, analizy, odtwarzania, Dźwięku na żywo lub strumieni. Dane mogą obejmować losowe identyfikatory instalacji i sesji, wersję aplikacji, kompilacji i systemu, język, kategorię źródła oraz przedział czasu trwania. Przed zapisaniem w bazie identyfikatory instalacji i sesji są haszowane algorytmem HMAC. Baza zdarzeń nie zawiera zaimportowanych multimediów, dźwięku, nagrań z mikrofonu, nazw plików, adresów URL źródeł, dowolnego tekstu, danych konta ani adresów IP. Cloudflare zapewnia infrastrukturę usługi i bazy danych oraz przetwarza standardowe informacje o żądaniach sieciowych w celu dostarczania i ochrony usługi. Dane te nie są wykorzystywane do reklam ani śledzenia między aplikacjami."
+        ],
+        [
+          "Kontakt",
+          "Gdy napiszesz do wsparcia, otrzymujemy adres oraz treść wiadomości wysłanej przez Ciebie i używamy ich wyłącznie do udzielenia odpowiedzi."
+        ],
+        [
+          "Zastrzeżenie medyczne",
+          "TactiBeat nie jest wyrobem medycznym i nie zastępuje aparatów słuchowych, implantów ślimakowych, opieki klinicznej ani porady specjalisty."
+        ]
+      ],
+      "haptic-music-app": [
+        [
+          "Pliki muzyczne",
+          "Zaimportuj lokalne audio i oglądaj falę dźwiękową wraz z zsynchronizowanymi impulsami."
+        ],
+        [
+          "Wideo z dźwiękiem",
+          "Otwieraj pliki wideo i czuj rytm podczas oglądania w odtwarzaczu."
+        ],
+        [
+          "Zapisane wibracje",
+          "Zapisuj wyniki analizy, aby odtwarzać je ponownie bez powtarzania obliczeń."
+        ]
+      ],
+      "music-vibration-app": [
+        [
+          "Oddzielne impulsy",
+          "Wyraźne uderzenia z przerwami zamiast jednostajnego drżenia."
+        ],
+        [
+          "Akcent na rytm lub bas",
+          "Wybieraj spośród sześciu profili podkreślających rytm, głęboki bas lub drobne detale."
+        ],
+        [
+          "Siła i synchronizacja",
+          "Dostosuj intensywność, czułość, gęstość oraz przesunięcie czasowe do nagrania i urządzenia."
+        ]
+      ],
+      "live-audio-haptics": [
+        [
+          "Wibracje z mikrofonu",
+          "Przekładaj dźwięki otoczenia na impulsy w czasie rzeczywistym po przyznaniu dostępu."
+        ],
+        [
+          "Bezpośrednie strumienie",
+          "Śledź aktywność zgodnych bezpośrednich linków audio i wideo. HLS obsługuje tylko odtwarzanie."
+        ],
+        [
+          "Wspólne ustawienia",
+          "Reguluj intensywność, czułość, gęstość i profil mapowania dla Dźwięku na żywo oraz strumieni."
+        ]
+      ],
+      "tactile-audio-accessibility": [
+        [
+          "Rytm przez dotyk",
+          "Śledź wyczucie czasu, odstępy między impulsami i wyraźne zmiany dynamiki."
+        ],
+        [
+          "Czytelna wizualizacja",
+          "Podglądaj falę dźwiękową, rozkład impulsów, ich intensywność i ostrość."
+        ],
+        [
+          "Analiza na urządzeniu",
+          "Przetwarzaj pliki lokalnie i przechowuj wyniki wibracji na swoim urządzeniu."
+        ]
+      ]
+    }
   }
 }

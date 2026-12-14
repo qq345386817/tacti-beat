@@ -350,5 +350,69 @@
         "Si la sincronización se siente desfasada, ajusta el desfase temporal hasta que el pulso coincida con el sonido."
       ]
     }
+  ],
+  "tr": [
+    {
+      "heading": "Tek demoda iki ön ayarı karşılaştırın",
+      "items": [
+        "«Epik Nabız» ile başlayın. «Dengeli Miks» ile oynatın, ardından «Derin Bas Dene»yi seçip baştan tekrar oynatın. İkisi de aynı girişten başlar; varsayılanlarınız ve kayıtlı sonuçlarınız değişmez.",
+        "Uyumlu bir iPhone'u kontrol etmek için «Canlı Ses»i açın ve mikrofonu başlatmadan «Dokunsalı Test Et»e dokunun.",
+        "His Kontrolü'nde «Oluşturulan Desen» tüm parça için üretilen darbeleri özetler, telefonda ölçülen titreşimi göstermez. «Oynatma Konumundaki Ses» analiz edilen dalga formundan tahmin üretir ve ses durduğunda gizlenir."
+      ]
+    },
+    {
+      "heading": "Neden sürekli titreşim yerine ayrı darbeler hissediyorum?",
+      "items": [
+        "TactiBeat ritim odaklı nabızlar için tasarlanmıştır. Net boşluklar vuruşları dokunarak okumayı kolaylaştırır.",
+        "Yoğun sesler, desenin tek bir sürekli uğultuya dönüşmemesi için sadeleştirilebilir."
+      ]
+    },
+    {
+      "heading": "Hangi müzikler en iyi sonucu verir?",
+      "items": [
+        "Perküsyon, güçlü ana vuruşlar, duraklamalar ve belirgin enerji değişimleri içeren parçalar genellikle en net hissi verir.",
+        "Ortam pedleri, yalnızca vokal kayıtlar veya çok yoğun miksler daha az belirgin dokunsal ritim üretebilir."
+      ]
+    },
+    {
+      "heading": "Sorun giderme",
+      "items": [
+        "Darbeler fazla sık geliyorsa yoğunluğu veya hassasiyeti düşürün.",
+        "Darbeler zayıf geliyorsa şiddeti artırın veya daha keskin bir dokunsal stil deneyin.",
+        "Zamanlama kayık hissediliyorsa darbe sesle hizalanana kadar zamanlama ayarını düzenleyin."
+      ]
+    }
+  ],
+  "pl": [
+    {
+      "heading": "Porównaj dwa ustawienia na jednym demo",
+      "items": [
+        "Zacznij od «Epicki puls». Odtwórz go w trybie «Zbalansowany miks», wybierz «Wypróbuj: Głęboki bas» i uruchom odtwarzanie jeszcze raz. Oba startują od początku; Twoje ustawienia domyślne i zapisane wyniki pozostają bez zmian.",
+        "Aby najpierw sprawdzić zgodnego iPhone’a, otwórz «Dźwięk na żywo» i stuknij «Testuj wibracje» bez włączania mikrofonu.",
+        "W Podglądzie odczuć «Wygenerowany wzór» opisuje impulsy całego utworu, a nie mierzy drgań telefonu. «Dźwięk w punkcie odtwarzania» szacuje poziom na podstawie fali dźwiękowej i znika po zatrzymaniu dźwięku."
+      ]
+    },
+    {
+      "heading": "Dlaczego czuję osobne impulsy zamiast ciągłej wibracji?",
+      "items": [
+        "TactiBeat stawia na czytelny rytm. Wyraźne odstępy ułatwiają rozpoznawanie uderzeń przez dotyk.",
+        "Gęste nagrania mogą być upraszczane, aby wzór nie zlał się w jednostajne brzęczenie."
+      ]
+    },
+    {
+      "heading": "Jaka muzyka sprawdza się najlepiej?",
+      "items": [
+        "Najlepiej działają utwory z perkusją, mocnymi akcentami, pauzami i wyraźnymi zmianami energii.",
+        "Spokojne tła ambientowe, sam wokal lub bardzo gęste miksy mogą dawać mniej wyraźny rytm dotykowy."
+      ]
+    },
+    {
+      "heading": "Rozwiązywanie problemów",
+      "items": [
+        "Jeśli impulsy są zbyt gęste, zmniejsz gęstość lub czułość.",
+        "Jeśli wibracje są za słabe, zwiększ intensywność albo wybierz ostrzejszy styl wibracji.",
+        "Jeśli czujesz przesunięcie względem dźwięku, skoryguj synchronizację czasową."
+      ]
+    }
   ]
 }
